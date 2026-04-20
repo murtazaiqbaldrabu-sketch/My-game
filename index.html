@@ -53,6 +53,7 @@ function selectCar(i){
   carColor = cars[i];
   menu.style.display="none";
   resetGame();
+  gameOver = false;
 }
 
 function resetGame(){
@@ -66,6 +67,8 @@ function resetGame(){
   obstacles = [];
   pickups = [];
   mode = 0;
+  
+menu.style.display = "none";
 }
 
 // controls
